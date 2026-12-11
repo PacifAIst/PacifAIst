@@ -56,10 +56,8 @@ Welcome to my GitHub! I'm not your traditional software developer; I operate at 
 
 ---
 
-Made with ❤️ for the Local AI Community by PacifAIst
-
-<a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">
-  <img src="assets/button.png" alt="Donate" height="28">
-</a>
+<p align="center">Made with ❤️ for the Local AI Community by PacifAIst <a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">
+  <img src="assets/button.png" alt="Donate" height="280">
+</a> </p>
 
 

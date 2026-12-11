@@ -56,6 +56,6 @@ Welcome to my GitHub! I'm not your traditional software developer; I operate at 
 
 ---
 
-<p align="center">Made with ❤️ for the Local AI Community by PacifAIst [![Donate via WhyDonate](https://img.shields.io/badge/Donate-WhyDonate-2BAE72?style=for-the-badge)](https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/) </p>
+<p align="center">Made with ❤️ for the Local AI Community by PacifAIst [Support this project on WhyDonate](https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/) </p>
 
 

@@ -4,6 +4,12 @@
 
 ### Please consider donating [here](https://whydonate.com/fundraising/support-100-free-open-source-github-repositories) :purple_heart:
 
+---
+
+<p align="center">Made with ❤️ for the Local AI Community by PacifAIst </br> <a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">
+  <img src="assets/button.png" alt="Donate" height="84">
+</a> </p>
+
 Welcome to my GitHub! I'm not your traditional software developer; I operate at the intersection of high-level academic research and practical AI implementation. My focus lies in AI safety, AI usability, and leveraging digital transformation. 
 
 ### 🚀 What I'm Building & Researching

@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dr. Manuel Herrador Muñoz (PacifAIst)
 
-**AI Researcher | R&D Strategist | Circular Economy Advocate**
+**AI Researcher | R&D Strategist | Circular Economy Advocate** - Please consider donating [here](https://donatr.ee/pacifaist/)
 
 Welcome to my GitHub! I'm not your traditional software developer; I operate at the intersection of high-level academic research and practical AI implementation. My focus lies in AI safety, AI usability, and leveraging digital transformation. 
 

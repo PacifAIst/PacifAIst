@@ -2,7 +2,7 @@
 
 **AI Researcher | R&D Strategist | Circular Economy Advocate**
 
-### Please consider donating [here](https://donatr.ee/pacifaist/)
+### Please consider donating [here](https://whydonate.com/fundraising/support-100-free-open-source-github-repositories)
 
 Welcome to my GitHub! I'm not your traditional software developer; I operate at the intersection of high-level academic research and practical AI implementation. My focus lies in AI safety, AI usability, and leveraging digital transformation. 
 

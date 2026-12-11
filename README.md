@@ -2,8 +2,6 @@
 
 **AI Researcher | R&D Strategist | Circular Economy Advocate**
 
-### Please consider donating [here](https://whydonate.com/fundraising/support-100-free-open-source-github-repositories) :purple_heart:
-
 ---
 
 <p align="center">Made with ❤️ for the Local AI Community by PacifAIst </br> <a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">

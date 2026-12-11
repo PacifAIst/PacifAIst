@@ -56,8 +56,6 @@ Welcome to my GitHub! I'm not your traditional software developer; I operate at 
 
 ---
 
-<p align="center">Made with ❤️ for the Local AI Community by PacifAIst  <link href="https://plugin.whydonate.com/wdplugin-style.css" rel="stylesheet" type="text/css">
-<div id="share-widget-support-100-free-open-source-github-repositories" class="share-widget" data-slug="support-100-free-open-source-github-repositories" data-lang="en" data-card="hide" data-form_mode="donation-button" data-primary-color="#2BAE72" data-secondary-color="#1E8A57" data-font-family="Inter" data-button-radius="4" data-card-radius="4" data-donation-amount-size="16" data-button-text-size="20"></div>
-<script src="https://plugin.whydonate.com/wp_styling.js" type="text/javascript"></script></p>
+<p align="center">Made with ❤️ for the Local AI Community by PacifAIst</p>
 
 

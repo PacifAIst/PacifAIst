@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dr. Manuel Herrador Muñoz ([PacifAIst.Com](https://pacifaist.com/))
+# 👋 Hi, I'm Dr. Manuel Herrador Muñoz (PacifAIst)
 
 **AI Researcher | R&D Strategist | Circular Economy Advocate | Robots + Humanoids**
 

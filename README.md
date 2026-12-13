@@ -2,10 +2,6 @@
 
 **AI Researcher | R&D Strategist | Circular Economy Advocate**
 
-<link href="https://plugin.whydonate.com/wdplugin-style.css" rel="stylesheet" type="text/css">
-<div id="share-widget-support-100-free-open-source-github-repositories" class="share-widget" data-slug="support-100-free-open-source-github-repositories" data-lang="en" data-card="hide" data-form_mode="donation-button" data-primary-color="#2BAE72" data-secondary-color="#1E8A57" data-font-family="Inter" data-button-radius="4" data-card-radius="4" data-donation-amount-size="16" data-button-text-size="20"></div>
-<script src="https://plugin.whydonate.com/wp_styling.js" type="text/javascript"></script>
-
 ---
 
 <p align="center">Made with ❤️ for the Local AI Community by PacifAIst </br> <a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">

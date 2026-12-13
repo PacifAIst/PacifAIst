@@ -8,7 +8,7 @@
   <img src="assets/button.png" alt="Donate" height="84">
 </a> </p>
 
-Welcome to my GitHub! I'm not your traditional software developer; I operate at the intersection of high-level academic research and practical AI implementation. My focus lies in AI safety, AI usability, robots + humanoids, and leveraging digital transformation. 
+Welcome to my GitHub! I'm not your traditional software developer; I operate at the intersection of high-level academic research and practical AI implementation. My focus lies in AI safety, AI usability, robots + humanoids for leveraging digital transformation. 
 
 ### 🚀 What I'm Building & Researching
 * 🦥 **[Quansloth:](https://github.com/PacifAIst/Quansloth)** (150+ stars) A local AI server optimizing LLM inference & VRAM for consumer-grade HW with Google's Turboquant.

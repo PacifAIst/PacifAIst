@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dr. Manuel Herrador Muñoz (PacifAIst)
 
-**AI Researcher | R&D Strategist | Circular Economy Advocate | Robots + Humanoids**
+**AI Researcher | Safefy | Usability | R&D Strategist | Circular Economy Advocate | Robots + Humanoids**
 
 ---
 

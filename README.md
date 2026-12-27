@@ -19,6 +19,7 @@ Welcome to my GitHub! I'm not your traditional software developer; I operate at 
 * 🎥 **[Survany:](https://github.com/PacifAIst/survany)** AI monitoring in any browser tab or camera, with human approval to trigger alerts in Telegram + email + MCP.
 * 🛡️ **[The PacifAIst Benchmark (below):](https://github.com/PacifAIst/PacifAIst)** Research paper & tool on AI alignment, safety, and testing if models prioritize human survival.
 * 🎮 **[WaitHard:](https://github.com/PacifAIst/waithard)** 1v1 game of patience. Play in your browser/Android with a code, no account. P2P, end-to-end encrypted, Rust+Blender.
+* 🔏 **[PostQNET:](https://github.com/PacifAIst/postqnet)**  Top-nocht post-quantum tunnel pqn:// . Hybrid X25519+ML-KEM-768 keys, interception is reported to both ends.
 * 🐟 **[Tunnaude:](https://github.com/PacifAIst/tunnaude)** With a free Claude web account, you can run local files—just like with a paid subscription—no VS Code/other tools.
 * 👾 **[ProxyFace:](https://github.com/PacifAIst/Proxyface)** A collaborative web and Windows App featuring alive retro 16-bit pixel art interfaces for Large Language Models.
 * 😴 **[CLAUDOWN:](https://github.com/PacifAIst/claudown)** Let Claude Code work while you sleep; Tracks your limits for free, lets it finish up, and shuts down your PC.

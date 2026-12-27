@@ -13,7 +13,7 @@ Welcome to my GitHub! I'm not your traditional software developer; I operate at 
 ### 🚀 What I'm Building & Researching
 * 🦥 **[Quansloth:](https://github.com/PacifAIst/Quansloth)** (150+ stars) A local AI server optimizing LLM inference & VRAM for consumer-grade HW with Google's Turboquant.
 * 🔗 **[RunSnack:](https://github.com/PacifAIst/runsnack)** P2P GPU sharing via a single link — no accounts, no cloud, no fees. Works on AMD64, NVIDIA Jetson, and DGX Spark.
-* 📹 **[TailZap:](https://github.com/PacifAIst/tailzap)**  Free secure no account video calls for two. Send a link or QR to start. P2P, post-quantum encrypted (X25519+ML-KEM-1024).
+* 📹 **[TailZap:](https://github.com/PacifAIst/tailzap)**  Secure no account video calls for two. Send a link or QR to start. P2P, post-quantum encrypted (X25519+ML-KEM-1024).
 * 🔐 **[PostQPN:](https://github.com/PacifAIst/postqpn)** A free PostQuantum Private Network using X-Wing (ML-KEM-768+X25519) hosted on a VPS you choose.
 * 👵 **[Unhand:](https://github.com/PacifAIst/unhand)** Stops remote-access scams on Windows. Takes a stranger's hand off your parents' mouse, and cuts the internet.
 * 🎥 **[Survany:](https://github.com/PacifAIst/survany)** AI monitoring in any browser tab or camera, with human approval to trigger alerts in Telegram + email + MCP.

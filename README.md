@@ -28,7 +28,7 @@ Welcome to my GitHub! I'm not your traditional software developer; I operate at 
 * 👾 **[FREE-WARS:](https://github.com/PacifAIst/free-wars)** (BETA) A 3D fixed-shooter crowd game for the browser, create your own maps and game clones.
 * 📑 **[OFFTOCO:](https://github.com/PacifAIst/Offtoco)** OFFline TOken COunter for GPT, Claude and Gemini — web, CLI and Windows desktop. Zero knowledge.
 * 🧠 **[FRUGAILS:](https://github.com/PacifAIst/frugails)**  Android app (based on MIT research) for non-invasive 40Hz auditory and visual stimulation to protect white matter.
-* 🔦 **[NoAdsFlashLight:](https://github.com/PacifAIst/noadsflashlight)** One of the very few fully-free Android flashlight apps without ads. Size is 93KBs, works in every Android version.
+* 🔦 **[NoAdsFlashLight:](https://github.com/PacifAIst/noadsflashlight)** One of the very few free Android flashlight apps without ads. Size is 93KBs, works on every Android version.
 * 🌍 **[Digital Transformation (Google Scholar):](https://scholar.google.com/citations?user=CjupRIkAAAAJ&hl=en)** Integrating AI to drive circular economy frameworks and revitalize smart cities.
 
 ### 📫 Let's Connect
